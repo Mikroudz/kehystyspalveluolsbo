@@ -261,7 +261,7 @@
     flex-wrap: wrap;
     font-size: min(1.3vw, 1em);
   }
-  #sidebyside-gallery h4.title {
+  #sidebyside-gallery h2.title {
     font-weight: 900;
     font-size: 1.875em;
     line-height: 1.93333333;
