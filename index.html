@@ -147,12 +147,12 @@
             </a>
 
             <!--Main Nav-->
-            <nav id="navbar-menu">
+            <nav id="navbar-menu" aria-label="Päävalikko">
                 <ul>
-                    <li class="hero start"><a class="active" href="#hero">Etusivu</a></li>
-                    <li class="sidebyside"><a href="#sidebyside">Palvelut</a></li>
-                    <li class="sidebyside-reverse sidebyside-gallery"><a href="#sidebyside-reverse">Kehystys</a></li>
-                    <li class="cta footer"><a href="#cta">Yhteystiedot</a></li>
+                    <li><a class="active" aria-current="page" href="/">Etusivu</a></li>
+                    <li><a href="/palvelut/">Palvelut</a></li>
+                    <li><a href="/palvelualueet/">Palvelualueet</a></li>
+                    <li><a href="/yhteystiedot/">Yhteystiedot</a></li>
                 </ul>
             </nav>
 
@@ -340,10 +340,10 @@
                     </ul>
                     <ul>
                         <li class="list-title">Pikalinkit</li>
-                        <li><a href="#hero">Aloitus</a></li>
-                        <li><a href="#sidebyside">Palvelut</a></li>
-                        <li><a href="#sidebyside-reverse">Kehystys</a></li>
-                        <li><a href="#cta">Yhteystiedot</a></li>
+                        <li><a href="/">Aloitus</a></li>
+                        <li><a href="/palvelut/">Palvelut</a></li>
+                        <li><a href="/palvelualueet/">Palvelualueet</a></li>
+                        <li><a href="/yhteystiedot/">Yhteystiedot</a></li>
                     </ul>
 
                 </div>
@@ -358,44 +358,5 @@
 
 
     <script defer src="nav.js"></script>
-    <!--
-        This script adds a class to the body after scrolling 100px
-        and we used these body.scroll styles to create some on scroll 
-        animations with the navbar
-    -->
-    <script defer>
-        document.addEventListener('scroll', (e) => { 
-            const scroll = document.documentElement.scrollTop;
-            if (scroll >= 100) {
-                document.querySelector('body').classList.add('scroll')
-            } else {
-                document.querySelector('body').classList.remove('scroll')
-            }
-        });
-
-        const sections = document.querySelectorAll("section, footer");
-        const navLi = document.querySelectorAll("#navigation #navbar-menu ul li");
-
-        window.onscroll = () => {
-            var current = "";
-
-            sections.forEach((section) => {
-                const sectionTop = section.offsetTop;
-                if (pageYOffset >= sectionTop ) {
-                    current = section.getAttribute("id"); 
-                }
-            });
-
-            navLi.forEach((li) => {
-                li.firstChild.classList.remove("active");
-                if (li.classList.contains(current)) {
-                    li.firstChild.classList.add("active");
-                }
-            });
-        };
-
-
-    </script>
-
 </body>
 </html>

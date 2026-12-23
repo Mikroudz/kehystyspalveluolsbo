@@ -393,6 +393,12 @@
     width: auto;
     height: 100%;
   }
+  #navigation .logo .light {
+    display: block;
+  }
+  #navigation .logo .dark {
+    display: none;
+  }
   #navigation #navbar-menu ul {
     padding: 0;
     display: flex;
